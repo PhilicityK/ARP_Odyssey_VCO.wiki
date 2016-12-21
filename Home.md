@@ -27,7 +27,7 @@ If you can’t find one of them try to get a matched pair of 2N3906/2N3904
 
 ***
 
-**Tuning procedure:**
+**Calibrating the VCO:**
 
 - R6 is used for pwm tuning
 - R19 is used for frequency tuning
