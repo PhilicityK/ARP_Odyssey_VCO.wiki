@@ -22,3 +22,15 @@ If you can’t find one of them try to get a matched pair of 2N3906/2N3904
 - Instead of soldering R39, T4 and T5 directly to the board you can solder in an 8-pin ic socket. This gives you the ability to experiment with different transistor pairings and thermal resistors and their behavior on v/oct tracking.
 
 - connect the jacks to the board as shown [here](https://github.com/PhilicityK/ARP_Odyssey_VCO/blob/master/schematic/ARP%20Odyssey%20VCO%20-%20Jacks.pdf)
+
+***
+
+**Trimming procedure:**
+
+- R6 is used for pwm tuning
+- R19 is used for frequency tuning
+- R22 is used for scale tuning
+
+more to come ...
+
+***
