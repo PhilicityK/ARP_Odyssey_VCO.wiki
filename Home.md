@@ -2,7 +2,7 @@
 
 ***
 
-**To get the best v/oct tracking and thermal stability I recommend the following things: **
+**To get the best v/oct tracking and thermal stability I recommend the following things:**
 
 - use metal film resistors with 1% tolerance or less
 - if possible replace T4 and T5 by a single package NPN/PNP transistor like the BC847BPN.
