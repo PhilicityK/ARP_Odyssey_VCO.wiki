@@ -29,10 +29,21 @@ If you can’t find one of them try to get a matched pair of 2N3906/2N3904
 
 **Calibrating the VCO:**
 
+
 - R6 is used for pwm tuning
+
+Make sure to turn all five control pots down and leave everything unconnected. Connect an oscilloscope to the square wave output. Now adjust R6 using a screwdriver until you reach a duty cycle of 50% which means that the square waves on and off time need to be equal to each other. Check if the duty cycle stays at around 50% over the whole range by turning up the frequency pot. Do further adjustments if needed.
+
+
 - R19 is used for frequency tuning
+
+Turn all control pots down. Now bring the fine tuning pot up to 50% (middle position). Connect the keyboard input to ground. With a scope connected to the square wave output you can adjust R19 until your signal frequency equals 20hz. Let the system run for a few minutes and check again as there might be a small temperature drift. 
+
+
 - R22 is used for scale tuning
 
-more to come ...
+Turn all control pots down. Connect the keyboard input to ground. With a scope connected to the square wave output turn the frequency pot up to exactly 100hz. Now you need to apply exactly 3V to the keyboard input (three octaves higher than ground). Adjust R22 until your output frequency is at exactly 800hz. Now repeat these steps until you have the correct values at 0V (100hz) and 3V(800hz).
+
 
 ***
+
